@@ -1,0 +1,3 @@
+-keep class com.phoneguard.app.data.api.** { *; }
+-keep class com.phoneguard.app.data.db.** { *; }
+-keep class com.goterl.lazysodium.** { *; }

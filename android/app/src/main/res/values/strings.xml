@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Sync Service</string>
+    <string name="channel_sync_name">Background Sync</string>
+    <string name="channel_sync_desc">Keeps device state synchronized</string>
+    <string name="device_admin_description">Enables theft lock screen protection and detects unauthorized unlock attempts</string>
+</resources>
